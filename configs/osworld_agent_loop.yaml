@@ -1,0 +1,3 @@
+- name: osworld_qwen3vl
+  _target_: osworld_verl_bridge.agent_loop.OSWorldQwen3VLAgentLoop
+
